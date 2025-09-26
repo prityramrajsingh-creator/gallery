@@ -1,0 +1,25 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #8dc5cf, #a0a9b2);
+}
+
+.artwork {
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.artwork:hover {
+  transform: scale(1.05);
+}
+
+.modal-body {
+  text-align: center;
+}
+
+.rounded-circle {
+  object-fit: cover;
+}
+
+.filter-btn {
+  margin: 0 5px 10px;
+}
